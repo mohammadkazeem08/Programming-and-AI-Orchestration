@@ -1,0 +1,48 @@
+# Unit 4 – Testing and Git
+
+## Project Overview
+This folder contains practical work completed for the Programming and AI Orchestration module, Unit 4.
+
+## Practical Activities
+
+### Exercise 4.1 – Automated Testing and Coverage
+- Installed Pytest and Pytest-Cov.
+- Executed automated tests.
+- Checked test coverage.
+
+### Exercise 4.2 – Test-Driven Development
+- Applied the Red-Green-Refactor approach.
+- Created and executed test cases.
+- Verified error handling.
+
+### Exercise 4.3 – Fixtures and Mocking
+- Used Pytest fixtures.
+- Created temporary CSV files using tmp_path.
+- Practised mocking file operations.
+
+### Exercise 4.4 – Git Branching
+- Created a Git repository.
+- Created and managed feature branches.
+- Committed and merged changes.
+
+### Exercise 4.5 – Parametrized Testing
+- Used pytest.mark.parametrize.
+- Tested multiple input conditions using one test function.
+
+### Exercise 4.6 – Linting and Formatting
+- Installed Ruff.
+- Checked code quality.
+- Fixed formatting and import issues.
+- Verified that all Ruff checks passed.
+
+## Tools and Technologies
+- Python
+- Google Colab
+- Pytest
+- Pytest-Cov
+- Ruff
+- Git
+- GitHub
+
+## Project Outcome
+The practical activities helped develop skills in automated testing, debugging, test coverage, code quality checking and version control.
